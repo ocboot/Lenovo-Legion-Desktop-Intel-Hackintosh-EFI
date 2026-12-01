@@ -1,0 +1,43 @@
+{
+  "repo": "Lenovo-Legion-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Lenovo Legion Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Legion Desktop Intel (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "lenovo",
+    "legion"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Lenovo/拯救者Legion/Legion 7000-28ICB",
+      "slug": "lenovo-legion-blade-7000-28icb-efi",
+      "title_en": "Lenovo Legion 7000-28ICB",
+      "folder": "Lenovo-Legion-7000-28ICB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/拯救者Legion/Legion 9000-34IMZ",
+      "slug": "lenovo-legion-blade-9000-34imz-efi",
+      "title_en": "Lenovo Legion 9000-34IMZ",
+      "folder": "Lenovo-Legion-9000-34IMZ",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/拯救者Legion/Y520T 25IKL",
+      "slug": "lenovo-y520t-25ikl-efi",
+      "title_en": "Lenovo Y520T 25IKL",
+      "folder": "Lenovo-Y520T-25IKL",
+      "version": "1.0.8"
+    }
+  ]
+}
