@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Lenovo Legion 7000-28ICB** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-7000-28ICB-EFI.7z) · [Details](https://ocboot.com/lenovo-legion-blade-7000-28icb-efi/)
-- **Lenovo Legion 9000-34IMZ** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-9000-34IMZ-EFI.7z) · [Details](https://ocboot.com/lenovo-legion-blade-9000-34imz-efi/)
-- **Lenovo Y520T 25IKL** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Y520T-25IKL-EFI.7z) · [Details](https://ocboot.com/lenovo-y520t-25ikl-efi/)
+- **Lenovo Legion 7000-28ICB** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-7000-28ICB-EFI.7z) · [Details](https://ocboot.com/lenovo-legion-blade-7000-28icb-hackintosh-efi/)
+- **Lenovo Legion 9000-34IMZ** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-9000-34IMZ-EFI.7z) · [Details](https://ocboot.com/lenovo-legion-blade-9000-34imz-hackintosh-efi/)
+- **Lenovo Y520T 25IKL** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Y520T-25IKL-EFI.7z) · [Details](https://ocboot.com/lenovo-y520t-25ikl-hackintosh-efi/)
 
 ## Installation Guide
 
